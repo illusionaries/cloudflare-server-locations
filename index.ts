@@ -64,6 +64,7 @@ export const CloudflareServerLocations = {
   "SJU": "San Juan, Puerto Rico",
   "YWG": "Winnipeg, Canada",
   "CVG": "Cincinnati, United States",
+  "MTY": "Monterrey, Mexico",
   "AMS": "Amsterdam, Netherlands",
   "ATH": "Athens, Greece",
   "ALA": "Almaty, Kazakhstan",
